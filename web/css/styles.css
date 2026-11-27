@@ -108,9 +108,10 @@ p { margin: 0; }
 @media (max-width: 1080px) {
   .nav, .header__cta { display: none; }
   .menu-btn { display: block; }
-  .nav.is-open {
-    display: flex; flex-direction: column; position: fixed; inset: 90px 0 0; z-index: 49;
-    background: var(--paper); padding: 24px 16px; gap: 0; overflow: auto;
+ .nav.is-open {
+    display: flex; flex-direction: column; position: fixed; top: 90px; left: 0; right: 0; bottom: 0;
+    height: calc(100dvh - 90px); z-index: 999;
+    background-color: #f6f3ee !important; padding: 24px 16px; gap: 0; overflow: auto;
   }
   .nav.is-open a { font-size: 1.8rem; font-weight: 800; font-stretch: 110%; padding: 14px 4px; border-radius: 0; border-bottom: 1px solid var(--line); background: none; }
 }
