@@ -85,7 +85,7 @@ p { margin: 0; }
 .header__row { display: flex; align-items: center; gap: 24px; height: 90px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; flex: none; }
 .logo svg { width: 40px; height: 40px; }
-.logo .logo__img { width: auto; height: 74px; display: block; mix-blend-mode: multiply; filter: contrast(1.25) brightness(1.22); }
+.logo .logo__img { width: auto; height: 74px; display: block; mix-blend-mode: multiply; filter: contrast(1.40) brightness(1.22); }
 .footer .logo .logo__img { height: 84px; }.footer .logo .logo__img { height: 84px; }@media (max-width: 560px) { .logo .logo__img { height: 60px; } }
 .logo__text { display: grid; line-height: 1; }
 .logo__name { font: 900 1.35rem/1 var(--display); font-stretch: 125%; letter-spacing: .02em; }
