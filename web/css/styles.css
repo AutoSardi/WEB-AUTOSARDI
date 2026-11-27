@@ -85,7 +85,7 @@ p { margin: 0; }
 .header__row { display: flex; align-items: center; gap: 24px; height: 90px; }
 .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; flex: none; }
 .logo svg { width: 40px; height: 40px; }
-.logo .logo__img { width: auto; height: 74px; display: block; }
+.logo .logo__img { width: auto; height: 74px; display: block; mix-blend-mode: multiply; }
 .footer .logo .logo__img { height: 84px; }
 @media (max-width: 560px) { .logo .logo__img { height: 60px; } }
 .logo__text { display: grid; line-height: 1; }
