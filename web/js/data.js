@@ -45,10 +45,23 @@ window.COCHES = [
     "combustible": "Diésel",
     "cambio": "Manual",
     "cv": 100,
-    "carroceria": "SUV compacto",
+    "carroceria": "",
     "tipo": "turismo",
     "precio": 8500,
-    "nota": "El más reciente del stock. Crossover urbano con los Airbump laterales que tanto protegen en aparcamientos."
+    "fotos": [
+      "img/coches/citroen-c4-cactus-2017.jpg",
+      "img/coches/citroen-c4-cactus-2017-2.jpg",
+      "img/coches/citroen-c4-cactus-2017-3.jpg",
+      "img/coches/citroen-c4-cactus-2017-4.jpg",
+      "img/coches/citroen-c4-cactus-2017-5.jpg",
+      "img/coches/citroen-c4-cactus-2017-6.jpg",
+      "img/coches/citroen-c4-cactus-2017-7.jpg",
+      "img/coches/citroen-c4-cactus-2017-8.jpg",
+      "img/coches/citroen-c4-cactus-2017-9.jpg",
+      "img/coches/citroen-c4-cactus-2017-10.jpg",
+      "img/coches/citroen-c4-cactus-2017-11.jpg",
+      "img/coches/citroen-c4-cactus-2017-12.jpg"
+    ]
   },
   {
     "id": "vw-golf-variant-2014",
