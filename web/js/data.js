@@ -230,10 +230,7 @@ window.COCHES = [
       "img/coches/audi-a5-2013-13.jpg",
       "img/coches/audi-a5-2013-14.jpg",
       "img/coches/audi-a5-2013-15.jpg",
-      "img/coches/audi-a5-2013-16.jpg",
-      "img/coches/audi-a5-2013-17.jpg",
-      "img/coches/audi-a5-2013-18.jpg",
-      "img/coches/audi-a5-2013-19.jpg"
+      "img/coches/audi-a5-2013-16.jpg"
     ]
   },
   {
