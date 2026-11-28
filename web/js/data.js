@@ -262,9 +262,7 @@ window.COCHES = [
       "img/coches/bmw-serie-5-2010-10.jpg",
       "img/coches/bmw-serie-5-2010-11.jpg",
       "img/coches/bmw-serie-5-2010-12.jpg",
-      "img/coches/bmw-serie-5-2010-13.jpg",
-      "img/coches/bmw-serie-5-2010-14.jpg",
-      "img/coches/bmw-serie-5-2010-15.jpg"
+      "img/coches/bmw-serie-5-2010-13.jpg"
     ]
   },
   {
