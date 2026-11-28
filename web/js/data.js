@@ -361,6 +361,42 @@ window.COCHES = [
       "img/coches/peugeot-207-2010-14.jpg",
       "img/coches/peugeot-207-2010-15.jpg"
     ]
+  },
+  {
+    "id": "volkswagen-golf-gt-2008",
+    "marca": "Volkswagen",
+    "modelo": "Golf GT",
+    "version": "2.0",
+    "anio": 2008,
+    "km": 299000,
+    "combustible": "Diésel",
+    "cambio": "Automático",
+    "cv": 177,
+    "carroceria": "Turismo",
+    "tipo": "turismo",
+    "precio": 4000,
+    "fotos": [
+      "img/coches/volkswagen-golf-gt-2008.jpg",
+      "img/coches/volkswagen-golf-gt-2008-2.jpg",
+      "img/coches/volkswagen-golf-gt-2008-3.jpg",
+      "img/coches/volkswagen-golf-gt-2008-4.jpg",
+      "img/coches/volkswagen-golf-gt-2008-5.jpg",
+      "img/coches/volkswagen-golf-gt-2008-6.jpg",
+      "img/coches/volkswagen-golf-gt-2008-7.jpg",
+      "img/coches/volkswagen-golf-gt-2008-8.jpg",
+      "img/coches/volkswagen-golf-gt-2008-9.jpg",
+      "img/coches/volkswagen-golf-gt-2008-10.jpg",
+      "img/coches/volkswagen-golf-gt-2008-11.jpg",
+      "img/coches/volkswagen-golf-gt-2008-12.jpg",
+      "img/coches/volkswagen-golf-gt-2008-13.jpg",
+      "img/coches/volkswagen-golf-gt-2008-14.jpg",
+      "img/coches/volkswagen-golf-gt-2008-15.jpg",
+      "img/coches/volkswagen-golf-gt-2008-16.jpg",
+      "img/coches/volkswagen-golf-gt-2008-17.jpg",
+      "img/coches/volkswagen-golf-gt-2008-18.jpg",
+      "img/coches/volkswagen-golf-gt-2008-19.jpg",
+      "img/coches/volkswagen-golf-gt-2008-20.jpg"
+    ]
   }
 ];
 
