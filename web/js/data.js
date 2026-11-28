@@ -397,6 +397,43 @@ window.COCHES = [
       "img/coches/volkswagen-golf-gt-2008-19.jpg",
       "img/coches/volkswagen-golf-gt-2008-20.jpg"
     ]
+  },
+  {
+    "id": "volkswagen-sharan-2012",
+    "marca": "Volkswagen",
+    "modelo": "Sharan",
+    "version": "2.0tdi",
+    "anio": 2012,
+    "km": 259000,
+    "combustible": "Diésel",
+    "cambio": "Automático",
+    "cv": 143,
+    "carroceria": "Turismo",
+    "tipo": "turismo",
+    "precio": 10500,
+    "fotos": [
+      "img/coches/volkswagen-sharan-2012.jpg",
+      "img/coches/volkswagen-sharan-2012-2.jpg",
+      "img/coches/volkswagen-sharan-2012-3.jpg",
+      "img/coches/volkswagen-sharan-2012-4.jpg",
+      "img/coches/volkswagen-sharan-2012-5.jpg",
+      "img/coches/volkswagen-sharan-2012-6.jpg",
+      "img/coches/volkswagen-sharan-2012-7.jpg",
+      "img/coches/volkswagen-sharan-2012-8.jpg",
+      "img/coches/volkswagen-sharan-2012-9.jpg",
+      "img/coches/volkswagen-sharan-2012-10.jpg",
+      "img/coches/volkswagen-sharan-2012-11.jpg",
+      "img/coches/volkswagen-sharan-2012-12.jpg",
+      "img/coches/volkswagen-sharan-2012-13.jpg",
+      "img/coches/volkswagen-sharan-2012-14.jpg",
+      "img/coches/volkswagen-sharan-2012-15.jpg",
+      "img/coches/volkswagen-sharan-2012-16.jpg",
+      "img/coches/volkswagen-sharan-2012-17.jpg",
+      "img/coches/volkswagen-sharan-2012-18.jpg",
+      "img/coches/volkswagen-sharan-2012-19.jpg",
+      "img/coches/volkswagen-sharan-2012-20.jpg",
+      "img/coches/volkswagen-sharan-2012-21.jpg"
+    ]
   }
 ];
 
