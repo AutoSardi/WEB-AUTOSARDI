@@ -296,6 +296,40 @@ window.COCHES = [
       "img/coches/volvo-xc60-2010-13.jpg",
       "img/coches/volvo-xc60-2010-14.jpg"
     ]
+  },
+  {
+    "id": "ford-fiesta-2009",
+    "marca": "Ford",
+    "modelo": "Fiesta",
+    "version": "1.6tdci",
+    "anio": 2009,
+    "km": 118000,
+    "combustible": "Diésel",
+    "cambio": "Manual",
+    "cv": 90,
+    "carroceria": "Turismo",
+    "tipo": "turismo",
+    "precio": 6500,
+    "fotos": [
+      "img/coches/ford-fiesta-2009.jpg",
+      "img/coches/ford-fiesta-2009-2.jpg",
+      "img/coches/ford-fiesta-2009-3.jpg",
+      "img/coches/ford-fiesta-2009-4.jpg",
+      "img/coches/ford-fiesta-2009-5.jpg",
+      "img/coches/ford-fiesta-2009-6.jpg",
+      "img/coches/ford-fiesta-2009-7.jpg",
+      "img/coches/ford-fiesta-2009-8.jpg",
+      "img/coches/ford-fiesta-2009-9.jpg",
+      "img/coches/ford-fiesta-2009-10.jpg",
+      "img/coches/ford-fiesta-2009-11.jpg",
+      "img/coches/ford-fiesta-2009-12.jpg",
+      "img/coches/ford-fiesta-2009-13.jpg",
+      "img/coches/ford-fiesta-2009-14.jpg",
+      "img/coches/ford-fiesta-2009-15.jpg",
+      "img/coches/ford-fiesta-2009-16.jpg",
+      "img/coches/ford-fiesta-2009-17.jpg",
+      "img/coches/ford-fiesta-2009-18.jpg"
+    ]
   }
 ];
 
