@@ -138,7 +138,26 @@ window.COCHES = [
     "carroceria": "Utilitario",
     "tipo": "turismo",
     "precio": 7500,
-    "nota": ""
+    "fotos": [
+      "img/coches/mercedez-c220-cdi-2011.jpg",
+      "img/coches/mercedez-c220-cdi-2011-2.jpg",
+      "img/coches/mercedez-c220-cdi-2011-3.jpg",
+      "img/coches/mercedez-c220-cdi-2011-4.jpg",
+      "img/coches/mercedez-c220-cdi-2011-5.jpg",
+      "img/coches/mercedez-c220-cdi-2011-6.jpg",
+      "img/coches/mercedez-c220-cdi-2011-7.jpg",
+      "img/coches/mercedez-c220-cdi-2011-8.jpg",
+      "img/coches/mercedez-c220-cdi-2011-9.jpg",
+      "img/coches/mercedez-c220-cdi-2011-10.jpg",
+      "img/coches/mercedez-c220-cdi-2011-11.jpg",
+      "img/coches/mercedez-c220-cdi-2011-12.jpg",
+      "img/coches/mercedez-c220-cdi-2011-13.jpg",
+      "img/coches/mercedez-c220-cdi-2011-14.jpg",
+      "img/coches/mercedez-c220-cdi-2011-15.jpg",
+      "img/coches/mercedez-c220-cdi-2011-16.jpg",
+      "img/coches/mercedez-c220-cdi-2011-17.jpg",
+      "img/coches/mercedez-c220-cdi-2011-18.jpg"
+    ]
   },
   {
     "id": "peugeot-5008-2017",
