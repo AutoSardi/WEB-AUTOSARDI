@@ -370,7 +370,7 @@ window.COCHES = [
     "anio": 2008,
     "km": 299000,
     "combustible": "Diésel",
-    "cambio": "Automático",
+    "cambio": "Manual",
     "cv": 177,
     "carroceria": "Turismo",
     "tipo": "turismo",
