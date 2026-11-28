@@ -330,6 +330,37 @@ window.COCHES = [
       "img/coches/ford-fiesta-2009-17.jpg",
       "img/coches/ford-fiesta-2009-18.jpg"
     ]
+  },
+  {
+    "id": "peugeot-207-2010",
+    "marca": "Peugeot",
+    "modelo": "207",
+    "version": "1.4hdi",
+    "anio": 2010,
+    "km": 260000,
+    "combustible": "Diésel",
+    "cambio": "Manual",
+    "cv": 80,
+    "carroceria": "Turismo",
+    "tipo": "turismo",
+    "precio": 2999,
+    "fotos": [
+      "img/coches/peugeot-207-2010.jpg",
+      "img/coches/peugeot-207-2010-2.jpg",
+      "img/coches/peugeot-207-2010-3.jpg",
+      "img/coches/peugeot-207-2010-4.jpg",
+      "img/coches/peugeot-207-2010-5.jpg",
+      "img/coches/peugeot-207-2010-6.jpg",
+      "img/coches/peugeot-207-2010-7.jpg",
+      "img/coches/peugeot-207-2010-8.jpg",
+      "img/coches/peugeot-207-2010-9.jpg",
+      "img/coches/peugeot-207-2010-10.jpg",
+      "img/coches/peugeot-207-2010-11.jpg",
+      "img/coches/peugeot-207-2010-12.jpg",
+      "img/coches/peugeot-207-2010-13.jpg",
+      "img/coches/peugeot-207-2010-14.jpg",
+      "img/coches/peugeot-207-2010-15.jpg"
+    ]
   }
 ];
 
