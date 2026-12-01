@@ -136,7 +136,7 @@
     return `
     <article class="car" data-reveal style="--d:${(i % 3) * 0.08}s">
       <div class="car__media">
- <img src="img/coches/${c.id}-1.jpg" onerror="this.onerror=null;this.src='${c.foto_lg || c.foto_sm}'" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+<img src="${(c.fotos && c.fotos[0]) || c.foto_lg || c.foto_sm}" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
         <span class="car__tag num">${eur(c.precio)}</span>
       </div>
       <div class="car__body">
