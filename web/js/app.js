@@ -187,7 +187,7 @@
     ];
     $('.ficha', fichaDlg).innerHTML = `
       <div class="ficha__media" style="position:relative;user-select:none">
-        <img id="ficha-main-img" src="${c.foto.lg}" alt="${esc(titulo(c))}" referrerpolicy="no-referrer">
+      <img src="${c.foto_lg || c.foto_sm}" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
         <button type="button" id="ficha-prev" aria-label="Foto anterior" style="display:none;position:absolute;left:12px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:rgba(15,23,42,.75);color:#fff;font-size:22px;cursor:pointer;z-index:2">‹</button>
         <button type="button" id="ficha-next" aria-label="Siguiente foto" style="display:none;position:absolute;right:12px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:rgba(15,23,42,.75);color:#fff;font-size:22px;cursor:pointer;z-index:2">›</button>
         <span id="ficha-counter" style="display:none;position:absolute;bottom:12px;right:12px;background:rgba(15,23,42,.78);color:#fff;padding:4px 10px;border-radius:999px;font-size:.82rem;font-weight:600;z-index:2">1 / 1</span>
