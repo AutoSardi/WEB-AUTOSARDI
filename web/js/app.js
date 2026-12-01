@@ -136,8 +136,7 @@
     return `
     <article class="car" data-reveal style="--d:${(i % 3) * 0.08}s">
       <div class="car__media">
-        <img src="${c.foto.sm}" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" width="545" height="409">
-        <div class="car__badges"><span class="badge">${esc(c.carroceria)}</span></div>
+     <img src="${c.foto || c.foto_sm}" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
         <span class="car__tag num">${eur(c.precio)}</span>
       </div>
       <div class="car__body">
