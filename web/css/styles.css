@@ -446,3 +446,5 @@ dialog.modal[open] { animation: pop .3s cubic-bezier(.2,.8,.2,1); }
     border-radius: 0 !important;
   }
 }
+.ficha__media { background: #0f1d30; }
+.ficha__media img { object-fit: contain !important; }
