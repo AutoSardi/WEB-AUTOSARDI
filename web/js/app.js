@@ -135,7 +135,7 @@
   function cardHTML(c, i = 0) {
     return `
     <article class="car" data-reveal style="--d:${(i % 3) * 0.08}s">
-      <div class="car__media">
+   <div class="car__media" style="position:relative">
 <img src="img/coches/${c.id}.jpg" onerror="this.onerror=null;this.src='${(c.fotos && c.fotos) || ''}'" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
    <span style="position:absolute;top:12px;right:12px;background:#0f1d30;color:#fff;padding:6px 12px;border-radius:999px;font-weight:700;font-size:.95rem;box-shadow:0 4px 12px rgba(0,0,0,.2)">${eur(c.precio)}</span>
       </div>
