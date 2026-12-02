@@ -137,7 +137,7 @@
     <article class="car" data-reveal style="--d:${(i % 3) * 0.08}s">
       <div class="car__media">
 <img src="img/coches/${c.id}.jpg" onerror="this.onerror=null;this.src='${(c.fotos && c.fotos) || ''}'" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-   <span class="car__price">${eur(c.precio)}</span>
+   <span class="car__badge">${eur(c.precio)}</span>
       </div>
       <div class="car__body">
         <h3 class="car__title"><a class="car__link" href="coches.html#${c.id}" data-ficha="${c.id}">${esc(titulo(c))}</a><small>${esc(c.version)}</small></h3>
@@ -198,7 +198,7 @@
           <p style="color:var(--muted);margin-top:4px">${esc(c.version)}</p>
         </div>
         <div class="ficha__price"><b class="num">${eur(c.precio)}</b><span>Precio final al contado</span></div>
-        <p>${esc(c.nota)}</p>
+        ${c.nota ?<p>${esc(c.nota)}</p>:"}
         <dl class="ficha__table">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
         <div class="ficha__actions">
           <button class="btn btn--accent" type="button" data-interesa="${c.id}">Me interesa este coche</button>
