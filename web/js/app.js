@@ -198,7 +198,7 @@
           <p style="color:var(--muted);margin-top:4px">${esc(c.version)}</p>
         </div>
         <div class="ficha__price"><b class="num">${eur(c.precio)}</b><span>Precio final al contado</span></div>
-        ${c.nota ?<p>${esc(c.nota)}</p>:"}
+   <p>${c.nota ? esc(c.nota) : ''}</p>
         <dl class="ficha__table">${rows.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
         <div class="ficha__actions">
           <button class="btn btn--accent" type="button" data-interesa="${c.id}">Me interesa este coche</button>
