@@ -137,6 +137,7 @@
     <article class="car" data-reveal style="--d:${(i % 3) * 0.08}s">
       <div class="car__media">
 <img src="img/coches/${c.id}.jpg" onerror="this.onerror=null;this.src='${(c.fotos && c.fotos) || ''}'" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+    <span class="car__price">${fmtEur(c.precio)}</span>
       </div>
       <div class="car__body">
         <h3 class="car__title"><a class="car__link" href="coches.html#${c.id}" data-ficha="${c.id}">${esc(titulo(c))}</a><small>${esc(c.version)}</small></h3>
@@ -186,9 +187,8 @@
     ];
     $('.ficha', fichaDlg).innerHTML = `
       <div class="ficha__media" style="position:relative;user-select:none">
-      <img src="${c.foto_lg || c.foto_sm}" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-        <button type="button" id="ficha-prev" aria-label="Foto anterior" style="display:none;position:absolute;left:12px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:rgba(15,23,42,.75);color:#fff;font-size:22px;cursor:pointer;z-index:2">‹</button>
-        <button type="button" id="ficha-next" aria-label="Siguiente foto" style="display:none;position:absolute;right:12px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:rgba(15,23,42,.75);color:#fff;font-size:22px;cursor:pointer;z-index:2">›</button>
+<img id="ficha-main-img" src="img/coches/${c.id}.jpg" onerror="this.onerror=null;this.src='${(c.fotos && c.fotos[0]) || ''}'" alt="${esc(titulo(c) + ' ' + c.version)}" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+        <button type="button" id="ficha-prev" aria-label="Foto anterior" style="display:none;position:absolute;left:12px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:0;background:rgba(15,29,48,.75);color:#fff;font-size:20px;cursor:pointer;z-index:2">&#8249;</button>        <button type="button" id="ficha-next" aria-label="Siguiente foto" style="display:none;position:absolute;right:12px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;border:none;background:rgba(15,23,42,.75);color:#fff;font-size:22px;cursor:pointer;z-index:2">›</button>
         <span id="ficha-counter" style="display:none;position:absolute;bottom:12px;right:12px;background:rgba(15,23,42,.78);color:#fff;padding:4px 10px;border-radius:999px;font-size:.82rem;font-weight:600;z-index:2">1 / 1</span>
       </div>
       <div class="ficha__body">
@@ -207,7 +207,7 @@
         <p class="ficha__fine">Garantía mínima de 12 meses según la Ley General para la Defensa de los Consumidores y Usuarios (RDL 1/2007). Datos según el anuncio; compruébalos con nosotros antes de la compra. Las fotos son del propio vehículo.</p>
       </div>`;
 
-    const galeria = [c.foto.lg];
+   const galeria = (Array.isArray(c.fotos) && c.fotos.length) ? [...c.fotos] : ['img/coches/' + c.id + '.jpg'];
     let fotoIdx = 0;
     const imgEl = $('#ficha-main-img', fichaDlg);
     const prevBtn = $('#ficha-prev', fichaDlg);
