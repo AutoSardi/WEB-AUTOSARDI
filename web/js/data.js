@@ -463,6 +463,39 @@ window.COCHES = [
       "img/coches/volkswagen-sharan-2012-20.jpg",
       "img/coches/volkswagen-sharan-2012-21.jpg"
     ]
+  },
+  {
+    "id": "volkswagen-tiguan-2011",
+    "marca": "Volkswagen",
+    "modelo": "Tiguan",
+    "version": "2.0tdi",
+    "anio": 2011,
+    "km": 329000,
+    "combustible": "Diésel",
+    "cambio": "Automático",
+    "cv": 143,
+    "carroceria": "SUV / 4x4",
+    "tipo": "suv",
+    "precio": 7950,
+    "fotos": [
+      "img/coches/volkswagen-tiguan-2011.jpg",
+      "img/coches/volkswagen-tiguan-2011-2.jpg",
+      "img/coches/volkswagen-tiguan-2011-3.jpg",
+      "img/coches/volkswagen-tiguan-2011-4.jpg",
+      "img/coches/volkswagen-tiguan-2011-5.jpg",
+      "img/coches/volkswagen-tiguan-2011-6.jpg",
+      "img/coches/volkswagen-tiguan-2011-7.jpg",
+      "img/coches/volkswagen-tiguan-2011-8.jpg",
+      "img/coches/volkswagen-tiguan-2011-9.jpg",
+      "img/coches/volkswagen-tiguan-2011-10.jpg",
+      "img/coches/volkswagen-tiguan-2011-11.jpg",
+      "img/coches/volkswagen-tiguan-2011-12.jpg",
+      "img/coches/volkswagen-tiguan-2011-13.jpg",
+      "img/coches/volkswagen-tiguan-2011-14.jpg",
+      "img/coches/volkswagen-tiguan-2011-15.jpg",
+      "img/coches/volkswagen-tiguan-2011-16.jpg",
+      "img/coches/volkswagen-tiguan-2011-17.jpg"
+    ]
   }
 ];
 
